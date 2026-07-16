@@ -328,7 +328,7 @@ export const PROJECTS: Project[] = [
       { label: "Async", value: "Non-blocking" },
       { label: "Platform", value: "Cross-OS" },
     ],
-    github: "https://github.com/eng-yossef/FacultySystem",
+    github: "https://github.com/eng-yossef/AI-Task-Notifier",
     featured: false,
   },
   {
@@ -367,6 +367,7 @@ export const PROJECTS: Project[] = [
       { label: "Devices", value: "All" },
     ],
     github: "https://github.com/eng-yossef/Quran",
+    liveDemo: "https://eng-yossef.github.io/Quran/",
     featured: false,
   },
 ];
