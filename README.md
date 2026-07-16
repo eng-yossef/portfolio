@@ -1,17 +1,31 @@
 # Youssef Khaled Abdou — Portfolio
 
-A premium, production-ready portfolio website built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.
+A premium, production-ready portfolio website built with **Next.js**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**.
 
-## Tech Stack
+## 📸 Portfolio Preview
+
+<p align="center">
+  <img src="./public/screenshot.png" alt="Youssef Khaled Portfolio Preview" width="100%">
+</p>
+
+## 🌐 Live Demo
+
+**🔗 Portfolio:** https://portfolio-xi-roan-86.vercel.app
+
+> Experience the live portfolio with interactive animations, case studies, and responsive design.
+
+---
+
+## 🚀 Tech Stack
 
 - **Framework:** Next.js 16 + React 19
 - **Language:** TypeScript
 - **Styling:** Tailwind CSS 4
-- **Animations:** Framer Motion, GSAP-ready
+- **Animations:** Framer Motion
 - **Icons:** Lucide React + Custom SVG
 - **Deployment:** Vercel
 
-## Features
+## ✨ Features
 
 - Dark mode glassmorphism design
 - Aurora gradient animated backgrounds
@@ -22,77 +36,83 @@ A premium, production-ready portfolio website built with Next.js, TypeScript, Ta
 - Magnetic buttons with spring physics
 - Project filtering and case study modals
 - Interactive terminal section
-- Command palette (Cmd+K)
+- Command palette (⌘/Ctrl + K)
 - Scroll progress indicator
 - Loading screen with progress bar
-- Responsive mobile experience
+- Fully responsive experience
 - SEO optimized (JSON-LD, Open Graph, sitemap, robots.txt)
 - Accessibility optimized
 
-## Getting Started
+## 🛠️ Getting Started
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open **http://localhost:3000**.
 
-## Deployment to Vercel
+## 🚀 Deployment to Vercel
 
-1. Push to GitHub
-2. Import repository on [vercel.com](https://vercel.com)
-3. Deploy
+1. Push your repository to GitHub.
+2. Import the repository into Vercel.
+3. Click **Deploy**.
 
-Or use CLI:
+Or deploy using the CLI:
 
 ```bash
 npx vercel --prod
 ```
 
-## Project Structure
+## 📁 Project Structure
 
-```
+```text
 src/
 ├── app/
-│   ├── layout.tsx          # Root layout with SEO metadata
-│   ├── page.tsx            # Main page assembling all sections
-│   ├── globals.css         # Design tokens, animations, utilities
-│   ├── sitemap.ts          # Dynamic sitemap generation
-│   └── robots.ts           # Robots.txt configuration
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── globals.css
+│   ├── sitemap.ts
+│   └── robots.ts
 ├── components/
-│   ├── layout/             # Navbar, Footer, CustomCursor, ScrollProgress, LoadingScreen
-│   ├── sections/           # Hero, About, Projects, TechStack, Achievements, etc.
-│   ├── ui/                 # GlassCard, Badge, MagneticButton, SectionHeading, Icons
-│   ├── effects/            # ParticleBackground, AuroraBackground, MouseGlow
-│   └── CommandPalette.tsx  # Keyboard-accessible command palette
+│   ├── layout/
+│   ├── sections/
+│   ├── ui/
+│   ├── effects/
+│   └── CommandPalette.tsx
 ├── hooks/
-│   └── useAnimations.ts    # Custom hooks for typing, scroll, intersection, etc.
+│   └── useAnimations.ts
 └── lib/
-    ├── data.ts             # All portfolio data (projects, skills, achievements)
-    └── utils.ts            # Utility functions (cn, formatDate)
+    ├── data.ts
+    └── utils.ts
 ```
 
-## Customization
+## 🎨 Customization
 
-All data is centralized in `src/lib/data.ts`. Update the following to personalize:
+All portfolio content is centralized in:
 
-- Personal information (SITE_CONFIG)
-- Navigation links (NAV_LINKS)
-- Skills (SKILL_CATEGORIES)
-- Projects (PROJECTS)
-- Achievements (ACHIEVEMENTS)
-- Training history (TRAINING)
-- Timeline (TIMELINE)
+```text
+src/lib/data.ts
+```
 
-## Performance
+You can easily customize:
 
-- Static generation for all pages
-- Dynamic imports for heavy components
+- Personal information
+- Navigation links
+- Skills
+- Projects
+- Achievements
+- Training
+- Timeline
+
+## ⚡ Performance
+
+- Static generation
+- Dynamic imports
 - Optimized package imports
-- Image format optimization (AVIF, WebP)
+- AVIF & WebP image optimization
 - Font preloading
 
-## License
+## 📄 License
 
 MIT
